@@ -1,6 +1,6 @@
 # Terminology
 
-<img width="1012" alt="ui-diagram" src="https://user-images.githubusercontent.com/806104/195441086-a19e34be-2c4e-4457-b265-74930da03475.png">
+<img width="1012" alt="ui-diagram" src="https://github.com/CodeEditApp/CodeEdit/assets/806104/3df54cc5-4c36-48d4-9aae-b0d4dff7707a">
 
 ## Overview
 
