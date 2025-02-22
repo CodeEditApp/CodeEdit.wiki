@@ -3,7 +3,7 @@ System feedback in CodeEdit ensures users receive timely and appropriate respons
 
 ## Feedback Types
 
-##@ **Beep**
+### **Beep**
 A brief audio cue signaling system feedback, such as pressing an invalid key. The sound alone conveys sufficient context, requiring no additional visual feedback. Beeps are non-intrusive and allow users to continue without disruption.
 
 **Use Case:** Minor errors or confirmations that do not require visual attention.
