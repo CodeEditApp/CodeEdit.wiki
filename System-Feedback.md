@@ -3,12 +3,12 @@ System feedback in CodeEdit ensures users receive timely and appropriate respons
 
 ## Feedback Types
 
-### **Beep**
+##@ **Beep**
 A brief audio cue signaling system feedback, such as pressing an invalid key. The sound alone conveys sufficient context, requiring no additional visual feedback. Beeps are non-intrusive and allow users to continue without disruption.
 
 **Use Case:** Minor errors or confirmations that do not require visual attention.
 
-## **Notifications**
+### **Notifications**
 Notifications appear in the upper-right of the workspace window and provide users with contextual updates. They consist of an icon, title, description, action buttons, and a dismiss option. Multiple notifications can be displayed at once.
 
 By default, notifications temporarily overlay the UI before moving out of view. Users can interact with them immediately or access them later through a notifications panel.
@@ -18,7 +18,7 @@ By default, notifications temporarily overlay the UI before moving out of view. 
 **Scope:** Global, Workspace  
 **Use Case:** Warnings, background process completions, or updates requiring user awareness.
 
-## **Alerts**
+### **Alerts**
 Alerts are displayed at the center of the workspace window, overlaying the UI with a dimmed background (scrim). They consist of a title, description, and actionable buttons.
 
 Alerts require immediate user action before proceeding, signaling critical errors or warnings that must be addressed.
@@ -26,7 +26,8 @@ Alerts require immediate user action before proceeding, signaling critical error
 **Scope:** Workspace  
 **Use Case:** Confirmations, destructive actions, or errors preventing further progress.
 
-## **Activity Viewer**
+### **Activities**
+
 The Activity Viewer, located in the center of the toolbar, provides real-time updates on background processes. It consists of primary text, optional secondary text (separated by " | " if both exist), and an optional progress indicator.
 
 Only one activity is visible at a time. If multiple activities occur simultaneously, a badge appears, allowing users to click and view all activities in a popover. Activities disappear once completed and are not stored for later access.
@@ -34,7 +35,8 @@ Only one activity is visible at a time. If multiple activities occur simultaneou
 **Scope:** Workspace, Global (e.g., Extension download progress)  
 **Use Case:** Build progress, file indexing, or extension installations.
 
-## **Bezel Notification (HUD)**
+### **Bezel Notifications (HUD)**
+
 A Bezel Notification (HUD) is a temporary overlay positioned at the bottom center of the workspace window. It consists of a large icon and optional supportive text (typically a few words). Bezel Notifications provide transient feedback and disappear after a short duration.
 
 Only one Bezel Notification can be displayed at a time.
@@ -42,7 +44,7 @@ Only one Bezel Notification can be displayed at a time.
 **Scope:** Workspace  
 **Use Case:** Quick confirmations like "Build Successful" or "File Renamed."
 
-## **Inline Messages**
+### **Inline Messages**
 Inline messages appear within the code editor, providing contextual feedback on specific lines of code. These messages indicate errors, warnings, or informational notices.
 
 - Each line can contain multiple messages, which may be truncated if space is limited.
