@@ -142,20 +142,19 @@ Instead of `var n: Int = 4` use `var number: Int = 4`.
 Placement of `attributes` is followed by the default behavior of SwiftLint. See [here](https://realm.github.io/SwiftLint/attributes.html). Be mind full to create whitespaces when a variable has an `attribute` placed above it.
 
 ```swift
-/* Valid example */
-@Binding var number2: Int = 5
-@State private var number1: Int = 4
-
-@Environment(\.color)
-private var color
-
-/* Invalid example */
+/* Don't use this */
 @State
 private var number: Int = 4
 @Binding
 var number2: Int = 5
 @Environment(\.color) private var color
 
+/* Use this instead */
+@Binding var number2: Int = 5
+@State private var number1: Int = 4
+
+@Environment(\.color)
+private var color
 ```
 
 ------
